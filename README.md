@@ -37,8 +37,8 @@ Imagine looking at an object and then moving your head slightly to the left.
 The object appears to shift relative to the background. Nearby objects shift more noticeably, while distant objects appear to move less.
  
 This phenomenon is called parallax.
- 
-![Two camera positions observing the same object, with rays intersecting at the object](two_view_triangulation.png)
+
+![Two-view triangulation](readme_img/two_view_triangulation.png)
  
 When we capture two photographs from different positions, we can identify the same physical point in both images. The difference in its image coordinates provides information about its depth.
  
@@ -290,7 +290,7 @@ Each camera observes a 2D projection of a physical 3D point. Given the camera pa
  
 The intersection of these rays gives us an estimate of the original 3D point.
  
-![Two camera centres, two viewing rays and their intersection at a 3D point](ray_intersection.png)
+![Ray-Intersection](readme_img/ray_intersection.png)
  
 I constructed the projection matrices for both camera positions:
  
@@ -361,6 +361,8 @@ The resulting value provided an estimate of the box's depth relative to the firs
 ## The Result: How Far Was the Box?
  
 The estimated distance of the red box was 56.7 cm, compared to its initial measured distance of approximately 60 cm.
+
+![Result-Snippet](readme_img/dist.png)
  
 ---
  
